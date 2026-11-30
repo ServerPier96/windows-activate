@@ -23,7 +23,7 @@
 
 <!-- بٹن 1 -->
 <div align="center">
-  <a href="https://share.google/b297aULk4RqW31Mi9">
+  <a href="https://share.google/EdT9govSR1YbHjd8V">
     <img src="https://img.shields.io/badge/DOWNLOAD-00ACC1?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00ACC1" alt="Download" />
   </a>
 </div>
@@ -225,7 +225,7 @@
 
 <!-- بٹن 2 -->
 <div align="center">
-  <a href="https://share.google/b297aULk4RqW31Mi9">
+  <a href="https://share.google/EdT9govSR1YbHjd8V">
     <img src="https://img.shields.io/badge/DOWNLOAD-00ACC1?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00ACC1" alt="Download" />
   </a>
 </div>
@@ -331,7 +331,7 @@ Windows 10 Home، Pro، Enterprise، Education، LTSC۔
 
 <!-- بٹن 3 -->
 <div align="center">
-  <a href="https://share.google/b297aULk4RqW31Mi9">
+  <a href="https://share.google/EdT9govSR1YbHjd8V">
     <img src="https://img.shields.io/badge/DOWNLOAD-00ACC1?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00ACC1" alt="Download" />
   </a>
 </div>
